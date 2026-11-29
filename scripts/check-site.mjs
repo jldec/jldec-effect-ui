@@ -25,7 +25,7 @@ const walk = async (dir) => {
 await walk(dist)
 
 const pages = {
-  'index.html': ['Effect UI', 'Jürgen Leschner'],
+  'index.html': ['Jürgen Leschner', 'img-1534'],
   'blog.html': ['Writings'],
   'blog/mcp.html': ['Model Context Protocol', '<iframe'],
   '404.html': ['Not found']
