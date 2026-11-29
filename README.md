@@ -1,5 +1,5 @@
 # jldec-effect-ui
-Content and static site generator for [jldec.me](jldec.me)
+Content and static site generator for [jldec.me](https://jldec.me)
 
 ## Scripts
 
