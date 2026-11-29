@@ -1,0 +1,7 @@
+lockfile: false
+
+allowBuilds:
+  esbuild: false
+  workerd: false
+minimumReleaseAgeExclude:
+  - effect@4.1.7
