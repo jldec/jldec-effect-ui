@@ -1,6 +1,5 @@
 # jldec-effect-ui
-
-Port of [jldec-astro](../jldec-astro) to [Effect UI](https://github.com/Effect-TS/ui). The live site stays on Astro until this app serves the same URLs. The remaining work is listed in [log/2026-11-28-migration-from-jldec-astro.md](log/2026-11-28-migration-from-jldec-astro.md).
+Content and static site generator for [jldec.me](jldec.me)
 
 ## Scripts
 
