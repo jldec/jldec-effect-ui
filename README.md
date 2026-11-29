@@ -48,7 +48,7 @@ public/                    # favicon, robots.txt, _redirects, _headers
 
 `public/_redirects` is the same table as the Astro site. `src/redirects.ts` reads it, follows chains, and registers each old path with `Route.redirect`. A request such as `/writings` is a 301 to `/blog`. Those URLs are not in the prerender list. On Cloudflare they are also applied from the copied `_redirects` file.
 
-Posts are ordered by `date`, newest first. A post page shows that date, a link to `/blog`, and Newer / Older links. The document head prefetches both neighbors and preloads the newer post's splash image. A `draft: true` post is included in `pnpm dev` and omitted from `pnpm build`.
+Posts are ordered by `date`, newest first. A post page shows that date, a list icon back to `/blog`, and chevrons for the newer and older posts. The document head prefetches both neighbors and preloads the newer post's splash image. A `draft: true` post is included in `pnpm dev` and omitted from `pnpm build`.
 
 ## Content
 
@@ -68,7 +68,7 @@ The parser also rejects raw HTML. The homepage button is a Markdown link. The th
 
 ## Styling
 
-Effect UI does not ship CSS. `Markdown.view` emits unstyled elements, and classes are added in the view with `.class()`. This app uses Tailwind v4 (`@tailwindcss/vite` and `@import "tailwindcss"`) and puts Tailwind Typography's `prose` class on the article. That is the pattern in the Effect UI markdown guide. The Astro monospace theme is not carried over.
+Effect UI does not ship CSS. `Markdown.view` emits unstyled elements, and classes are added in the view with `.class()`. This app uses Tailwind v4 (`@tailwindcss/vite` and `@import "tailwindcss"`) and Tailwind Typography's `prose` class. `src/styles.css` adds the Astro monospace look: 15px monospace, orange links and list markers, and the homepage Writings button. The menu and post icons are inline SVG.
 
 ## What this tree does not do yet
 

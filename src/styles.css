@@ -1,2 +1,113 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+
+/* Monospace column from the Astro site. 15px on the root locks prose to that size. */
+
+html {
+  font-family: monospace;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.prose {
+  line-height: 1.4;
+}
+
+.prose h1 {
+  font-size: 1.875rem;
+  text-transform: uppercase;
+}
+
+.prose h2 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+
+.prose p {
+  margin-top: 1.4rem;
+  margin-bottom: 1.4rem;
+}
+
+.prose ul {
+  list-style-type: square;
+  padding-inline-start: 1.75ch;
+}
+
+.prose ul > li {
+  margin: 0.2ch 0;
+  padding-inline-start: 0.25ch;
+}
+
+.prose li > p {
+  margin: 0;
+}
+
+.prose ul > li::marker {
+  color: #f97316;
+}
+
+.prose ol {
+  padding: 0 0 0 1.5ch;
+}
+
+.prose ol > li {
+  margin: 0 0 0.2ch 2ch;
+}
+
+.prose a {
+  text-decoration-thickness: 1px;
+  text-decoration-color: #f97316;
+  text-underline-offset: 2px;
+}
+
+.prose a:hover {
+  color: #f97316;
+  text-decoration-style: double;
+  text-decoration-color: #f97316;
+  text-decoration-thickness: 1.5px;
+}
+
+.prose a.button {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+  text-decoration-line: none;
+  border: 2px solid currentColor;
+  border-radius: 0.375rem;
+}
+
+.prose hr {
+  margin: 1.4rem 0;
+  padding-bottom: 1.5px;
+  border-top: solid 1.5px currentColor;
+  border-bottom: solid 1.5px currentColor;
+}
+
+.prose img {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 0.25rem;
+}
+
+.prose pre {
+  color: #7f7;
+  min-height: 70px;
+  border: solid 1.5px #f97316;
+  border-radius: 0.25rem;
+}
+
+.prose code::before,
+.prose code::after,
+.prose blockquote p::before,
+.prose blockquote p::after {
+  content: none;
+}
+
+.prose blockquote {
+  font-style: normal;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  border: solid 1.5px #f97316;
+  border-radius: 0.25rem;
+}
