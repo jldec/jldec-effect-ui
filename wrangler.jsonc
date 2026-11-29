@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jldec-effect-ui",
+  "compatibility_date": "2026-11-28",
+  "account_id": "a0b19134b3f8f7aaae377202538aafe3",
+  "assets": {
+    "directory": "dist",
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "logs": { "enabled": true },
+    "traces": { "enabled": true }
+  }
+}

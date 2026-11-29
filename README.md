@@ -8,6 +8,8 @@ Port of [jldec-astro](../jldec-astro) to [Effect UI](https://github.com/Effect-T
 pnpm dev       # Vite dev server, one request per page
 pnpm build     # Prerender HTML and assets to dist/
 pnpm preview   # Serve the build
+pnpm types     # Regenerate worker-configuration.d.ts
+pnpm ship      # Build and deploy the static Worker
 ```
 
 Node `>=22.12.0`, pnpm `12.24.0`. There is no lockfile (`lockfile: false` in `pnpm-workspace.yaml`). `@effect/ui` is not on npm. It is pinned to a [pkg.pr.new](https://pkg.pr.new) snapshot of `../effect-ts/ui` at `9d672abe745c`. `effect` is `^4.1.7`.
@@ -70,4 +72,4 @@ Effect UI does not ship CSS. `Markdown.view` emits unstyled elements, and classe
 
 ## What this tree does not do yet
 
-View transitions, image enlarge, and deploy are still ahead. `public/_headers` sets a short cache on HTML and a long cache on `/assets/*`. See the migration doc.
+View transitions and image enlarge are still ahead. `wrangler.jsonc` deploys `dist` as a static-only Worker: no Worker script, `not_found_handling: 404-page`. `public/_headers` sets a short cache on HTML and a long cache on `/assets/*`. See the migration doc.

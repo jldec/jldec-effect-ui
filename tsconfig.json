@@ -12,5 +12,5 @@
     "skipLibCheck": true,
     "types": ["vite/client", "@effect/ui/html/MarkdownContent", "@effect/ui/html/HtmlServerViteDocument"]
   },
-  "include": ["src/**/*.ts", "vite.config.ts"]
+  "include": ["src/**/*.ts", "vite.config.ts", "worker-configuration.d.ts"]
 }
