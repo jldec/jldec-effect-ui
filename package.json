@@ -11,6 +11,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "check": "tsc --noEmit && node scripts/check-markdown.mjs && vite build && node scripts/check-site.mjs && wrangler deploy --dry-run",
     "preview": "vite preview",
     "ship": "vite build && wrangler deploy",
     "types": "wrangler types --include-runtime false --strict-vars false"
@@ -24,11 +25,11 @@
     "trailingComma": "none"
   },
   "dependencies": {
-    "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@9d672abe745c",
+    "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@77391ee50ae3",
     "effect": "^4.1.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261127.1",
+    "@cloudflare/workers-types": "^5.20261128.1",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
